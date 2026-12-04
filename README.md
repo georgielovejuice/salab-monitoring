@@ -1,5 +1,11 @@
 # salab: Hybrid Network Monitoring with Zabbix
 
+![Zabbix](https://img.shields.io/badge/Zabbix-8.0-D40000?logo=zabbix&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-VE-E57000?logo=proxmox&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-24.04-E95420?logo=ubuntu&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-Docker_Compose-0078D4?logo=docker&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-4via6-3F3F46?logo=tailscale&logoColor=white)
+
 Log centralization and network monitoring for four Linux web servers, built by hand for a group sysadmin project at KMITL. Done and demoed on Nov 13, 2026.
 
 I built most of the infrastructure: the Proxmox homelab, proxy, firewall, team access, triggers, email alerts, dashboard and test scripts. Teammates set up the web VMs, and one runs the Zabbix server on Azure.
